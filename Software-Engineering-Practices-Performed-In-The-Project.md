@@ -11,6 +11,8 @@ index.html : is the View, its contains multiple interactive buttons that when cl
 * controller.js : is the Controller, it receives "button pressed" events from the view, then it updates both the view with the new content to show and the model with the new content to calculate.
 * model.js: is the Model, it receives calls from the controller and performs the actual Calculator logic. when done it sends the results back to the controller for further handling
 
+![MVC](https://preview.ibb.co/nhTOWQ/mvc.png)
+
 ## Tests Driven Development
 I have created a few Jasmine TDDs prior to my coding,
 the TDDs first checked a valid input and output and then checked an invalid input and output
@@ -23,3 +25,8 @@ during my coding session I have managed to check it and I have found some minor 
 ## Seqeuence Diagram
 In order to have beter understanding of my application's purpose and usage methods, I have created a Sequence Diagram to  guide me through the development process.
 ![](https://image.ibb.co/bzcGJ5/sequence.png)
+
+## Use Case Diagram
+In order to have better understanding of my application's abilities and flows, I have created a Use Case Diagram to guide me through the development process
+
+![UCD](https://image.ibb.co/bZgcrQ/Usecase_Diagaram.png)
