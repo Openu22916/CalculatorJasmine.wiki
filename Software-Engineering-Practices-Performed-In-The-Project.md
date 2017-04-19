@@ -30,3 +30,8 @@ In order to have beter understanding of my application's purpose and usage metho
 In order to have better understanding of my application's abilities and flows, I have created a Use Case Diagram to guide me through the development process
 
 ![UCD](https://image.ibb.co/bZgcrQ/Usecase_Diagaram.png)
+
+### Other **Obvious** SE Practices used in this project
+ *  US - As requested, I have performed a breakdown for all of the requirements into User Stories
+ *  Backlog - As requested, before the division of US between sprints they were all inserted into the project's backlog
+ *  Sprint - As requested, the US were divided between the two sprints
