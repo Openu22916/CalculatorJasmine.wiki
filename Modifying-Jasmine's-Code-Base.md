@@ -15,24 +15,25 @@ That’s basically saying that the issue request that the “toThrowError” fun
 
 ## Explore the codebase with related to the candidate issues and try to understand how to conduct the needed change
 1.	I have looked for usages for the “toThrowError” function in Google, I have came to the following stack overflow page:
-a.	https://stackoverflow.com/questions/21221697/using-tothrowerror-in-jasmine
+       https://stackoverflow.com/questions/21221697/using-tothrowerror-in-jasmine
 It basically says that the “toThrowError” function is used to catch js thrown errors using jasmine,
 The following example is stated:
-describe('toThrowError test case', function() {
 
-    it('test getRandomNumber function for undefined', function() {
-        expect(function() {
-            getRandomNumber(undefined);
-        }).toThrowError("You must provide a number");
-    });
+`describe('toThrowError test case', function() {`
 
-    it('test getRandomNumber function for 0', function() {
-        expect(function() {
-            getRandomNumber(0);
-        }).toThrowError("The maximum value must be greater than 0 and less than 100.");
-    });
+    `it('test getRandomNumber function for undefined', function() {`
+        `expect(function() {`
+            `getRandomNumber(undefined);`
+        `}).toThrowError("You must provide a number");`
+    `});`
 
-});
+    `it('test getRandomNumber function for 0', function() {`
+        `expect(function() {`
+            `getRandomNumber(0);`
+        `}).toThrowError("The maximum value must be greater than 0 and less than 100.");`
+    `});`
+`});`
+
 toThrowError matcher takes 1 or 2 parameters
 •	1 Parameter - Either exception message or exception type
 •	2 Parameters - Exception type and Exception message
@@ -40,11 +41,13 @@ toThrowError matcher takes 1 or 2 parameters
  
 3.	I will now reproduce this issue using the Jasmine calculator application that I have created.
 In my sample project, In my sample project, I have added a new button that throws an Error.
-Controller.prototype.ThrowSampleError = function()
-{
-	throw new Error();
-};
+
+`Controller.prototype.ThrowSampleError = function()`
+`{`
+	`throw new Error();`
+`};`
 I will use the Jasmine Project I had to call it as follows:
+
 `  it("Reproducing issue 1317", function() {`
     `expect(function() {	`
         `controller.ThrowSampleError();`
