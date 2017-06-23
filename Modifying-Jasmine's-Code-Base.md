@@ -39,9 +39,7 @@ The following example is stated:
 
         }).toThrowError("The maximum value must be greater than 0 and less than 100.");
 
-    });
-
-});`
+    });`
 
 toThrowError matcher takes 1 or 2 parameters
 •	1 Parameter - Either exception message or exception type
