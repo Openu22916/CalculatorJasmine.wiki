@@ -163,7 +163,7 @@ Git clone https://github.com/jasmine/jasmine.git
 Using a simple search, I have noticed that the problematic file within jasmine’s repository at the  following location: “jasmine/src/core/matchers/toThrowError.js”
 I have set my change in to the correct location of the getMatcher() function.
 I will now go through Jasmine’s contributers guide in order to add push my fix further.
-https://github.com/jasmine/jasmine/blob/master/.github/CONTRIBUTING.md
+
 I will now insert my fix according to the instructions:
 https://github.com/jasmine/jasmine/blob/master/.github/CONTRIBUTING.md
 
