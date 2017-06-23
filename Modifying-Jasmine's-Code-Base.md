@@ -49,21 +49,28 @@ toThrowError matcher takes 1 or 2 parameters
 3.	I will now reproduce this issue using the Jasmine calculator application that I have created.
 In my sample project, In my sample project, I have added a new button that throws an Error.
 
-`Controller.prototype.ThrowSampleError = function()`
-`{`
-	`throw new Error();`
-`};`
+`Controller.prototype.ThrowSampleError = function()
+{
+     throw new Error();
+};`
 I will use the Jasmine Project I had to call it as follows:
 
-`  it("Reproducing issue 1317", function() {`
-    `expect(function() {	`
-        `controller.ThrowSampleError();`
-    `}).toThrowError(Error); `
+`  it("Reproducing issue 1317", function() {
+
+    expect(function() {	
+
+        controller.ThrowSampleError();
+
+    }).toThrowError(Error);
 	
-    `expect(function() {`
-        `controller.ThrowSampleError();`
-    `}).toThrowError(); `
-  `});`
+    expect(function() {
+
+        controller.ThrowSampleError();
+
+    }).toThrowError(); 
+
+  });`
+
 The idea behind this test case is that if the bug issue wasn’t happening, both expect sections should return the same result (
 
 When using this function I get the following error message for the second function:
@@ -105,25 +112,42 @@ As the first argument is the function that is being sent (controller.ThrowSample
   ![](http://imgur.com/NdVWf0D.png)
 My plan is to add another case for the getMatcher function,
 This case will handle arguments list of size 1.
-`function getMatcher() {`
-          `var expected = null,`
-          `errorType = null;  `
 
-      `if (arguments.length == 1) {`
-        `errorType = Error;`
-      `} else if (arguments.length == 2) {`
-        `expected = arguments[1];`
-        `if (isAnErrorType(expected)) {`
-          `errorType = expected;`
-          `expected = null;`
-        `}`
-      `} else if (arguments.length > 2) {`
-        `errorType = arguments[1];`
-        `expected = arguments[2];`
-        `if (!isAnErrorType(errorType)) {`
-          `throw new Error(getErrorMsg('Expected error type is not an Error.'));`
-        `}`
-      `}`
+`function getMatcher() {
+
+          var expected = null,
+
+          errorType = null;  
+
+      if (arguments.length == 1) {
+
+        errorType = Error;
+
+      } else if (arguments.length == 2) {
+
+        expected = arguments[1];
+
+        if (isAnErrorType(expected)) {
+
+          errorType = expected;
+
+          expected = null;
+
+        }
+
+      } else if (arguments.length > 2) {
+
+        errorType = arguments[1];
+
+        expected = arguments[2];
+
+        if (!isAnErrorType(errorType)) {
+
+          `throw new Error(getErrorMsg('Expected error type is not an Error.'));
+
+        }
+
+      }
 …
 As expected this small change fixed the issue.
 A few words on this fix:
