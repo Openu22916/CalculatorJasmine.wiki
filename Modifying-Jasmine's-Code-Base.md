@@ -20,16 +20,27 @@ It basically says that the “toThrowError” function is used to catch js throw
 The following example is stated:
 
 `describe('toThrowError test case', function() {
+
     it('test getRandomNumber function for undefined', function() {
+
         expect(function() {
+
             getRandomNumber(undefined);
+
         }).toThrowError("You must provide a number");
+
     });
+
     it('test getRandomNumber function for 0', function() {
+
         expect(function() {
+
             getRandomNumber(0);
+
         }).toThrowError("The maximum value must be greater than 0 and less than 100.");
+
     });
+
 });`
 
 toThrowError matcher takes 1 or 2 parameters
