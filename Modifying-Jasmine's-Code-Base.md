@@ -69,22 +69,37 @@ The idea behind this test case is that if the bug issue wasn’t happening, both
 When using this function I get the following error message for the second function:
 **"Expected function not to throw an Error, but it threw Error."**
 This happens because a Jasmine error checking function called “getMatcher()" has the following if statements:
-`function getMatcher() {`
-  `var expected = null,`
-          `errorType = null;  `
-  `if (arguments.length == 2) {`
-        `expected = arguments[1];`
-        `if (isAnErrorType(expected)) {`
-          `errorType = expected;`
-          `expected = null;`
-        `}`
-      `} else if (arguments.length > 2) {`
-        `errorType = arguments[1];`
-        `expected = arguments[2];`
-        `if (!isAnErrorType(errorType)) {`
-          `throw new Error(getErrorMsg('Expected error type is not an Error.'));`
-        `}`
-      `}`
+`function getMatcher() {
+
+  var expected = null,
+
+   errorType = null;
+
+   if (arguments.length == 2) {
+
+        expected = arguments[1];
+
+        if (isAnErrorType(expected)) {
+
+          errorType = expected;
+
+          expected = null;
+
+        }
+
+       } else if (arguments.length > 2) {
+
+        errorType = arguments[1];
+
+        expected = arguments[2];
+
+        if (!isAnErrorType(errorType)) {
+
+          throw new Error(getErrorMsg('Expected error type is not an Error.'));
+
+        }
+
+      }
 …
 As the first argument is the function that is being sent (controller.ThrowSampleError), the second argument should be the error type (the “Error” class in this case, it could also be any one of extended implementations:
   ![](http://imgur.com/NdVWf0D.png)
