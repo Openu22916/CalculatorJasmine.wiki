@@ -5,7 +5,7 @@ I have looked through Jasmine’s Open issues, first of all I was really impress
 
 I have found the following issue(#1317),I believe that using my abilities and experience I will be able to fix it. 
 
- ![](http://i.imgur.com/NdVWf0D.png)
+ ![](http://imgur.com/jAabBQz.png)
  
 “The current behavior of toThrowError assumes that if the first argument isn't a string or a function, then it must be a regex; it subsequently calls .test on the undefined first argument and throws the error TypeError: expected.test is not a function (error partially suppressed by Protractor wrapping Jasmine).
 The behavior should change to .toThrowError() being identical to .toThrowError(Error).
@@ -77,7 +77,7 @@ This happens because a Jasmine error checking function called “getMatcher()" h
       `}`
 …
 As the first argument is the function that is being sent (controller.ThrowSampleError), the second argument should be the error type (the “Error” class in this case, it could also be any one of extended implementations:
-  ![](http://imgur.com/jAabBQz.png)
+  ![](http://imgur.com/NdVWf0D.png)
 My plan is to add another case for the getMatcher function,
 This case will handle arguments list of size 1.
 `function getMatcher() {`
