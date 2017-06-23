@@ -141,16 +141,10 @@ I have set my change in to the correct location of the getMatcher() function.
 I will now go through Jasmine’s contributers guide in order to add push my fix further.
 https://github.com/jasmine/jasmine/blob/master/.github/CONTRIBUTING.md
 I will now insert my fix according to the instructions:
+https://github.com/jasmine/jasmine/blob/master/.github/CONTRIBUTING.md
 
-> Please submit pull requests via feature branches using the semi-standard workflow of:
-> git clone git@github.com:yourUserName/jasmine.git              # Clone your fork
-> cd jasmine                                                     # Change directory
-> git remote add upstream https://github.com/jasmine/jasmine.git # Assign original repository to a remote named 'upstream'
-> git fetch upstream                                             # Pull in changes not present in your local repository
-> git checkout -b my-new-feature                                 # Create your feature branch
-> git commit -am 'Add some feature'                              # Commit your changes
-> git push origin my-new-feature                                 # Push to the branch
-> Once you've pushed a feature branch to your forked repo, you're ready to open a pull request. We favor pull requests with very small, single commits with a single purpose.
+![](http://imgur.com/GyWU1Vs.png)
+
 
 The last step (push) has returned  a “Permission denied” answer
 On the 23.6.17 - I have contacted Jasmine’s repository owner in order to give me the permissions to generate a pull request”
