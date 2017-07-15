@@ -19,7 +19,7 @@ That’s basically saying that the issue request that the “toThrowError” fun
 It basically says that the “toThrowError” function is used to catch js thrown errors using jasmine,
 The following example is stated:
 
-`//reporduce:
+`
 
     describe('toThrowError test case', function() {
 
