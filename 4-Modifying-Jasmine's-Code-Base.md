@@ -50,17 +50,18 @@ toThrowError matcher takes 1 or 2 parameters
 2. I will now reproduce this issue using the Jasmine calculator application that I have created.
 In my sample project, In my sample project, I have added a new button that throws an Error.
 
-`//reproducable button:
+`
 
-Controller.prototype.ThrowSampleError = function()
+    Controller.prototype.ThrowSampleError = function()
 {
      throw new Error();
 };`
 
 I will use the Jasmine Project I had to call it as follows:
 
-`//rerproduce in Spec:
-it("Reproducing issue 1317", function() {
+`
+
+    it("Reproducing issue 1317", function() {
 
     expect(function() {	
 
@@ -82,9 +83,9 @@ When using this function I get the following error message for the second functi
 **"Expected function not to throw an Error, but it threw Error."**
 This happens because a Jasmine error checking function called “getMatcher()" has the following if statements:
 
-`//problematic code:
+`
 
-function getMatcher() {
+    function getMatcher() {
 
   var expected = null,
 
@@ -126,9 +127,9 @@ implementations:
 My plan is to add another case for the getMatcher function,
 This case will handle arguments list of size 1.
 
-`//my minor fix:
+`
 
-function getMatcher() {
+    function getMatcher() {
 
           var expected = null,
 
