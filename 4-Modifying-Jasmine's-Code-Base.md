@@ -200,3 +200,15 @@ The last step (push) has returned  a “Permission denied” answer
 On the 23.6.17 - I have contacted Jasmine’s repository owner in order to give me the permissions to generate a pull request”
 I will update for any answers I will receive from him.
 
+Today(15.7.17) - I was given the permission to try and commit my changes to Jasmine's repository.
+https://travis-ci.org/jasmine/jasmine/builds/253906424
+My First Commit failed as can be seen at:
+![Failed Build](http://i.imgur.com/7zukMsL.png)
+
+This is due to the fail of the TDDs for the "getMatcher" function i have changed.
+So after a few checkups and updates in Jasmine's TDDs I have perfomed a second pull request:
+https://travis-ci.org/jasmine/jasmine/builds/253916250?utm_source=github_status&utm_medium=notification
+which was successfully built.
+![Successful buid](http://i.imgur.com/g6H9YGe.png)
+
+now all that is left for me to do is to wait and see if and when will my fix be pushed to Jasmine's Master.
