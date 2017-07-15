@@ -41,7 +41,7 @@ The following example is stated:
 
         }).toThrowError("The maximum value must be greater than 0 and less than 100.");
 
-    });`
+    });
 
 toThrowError matcher takes 1 or 2 parameters
 * 1 Parameter - Either exception message or exception type
@@ -62,7 +62,7 @@ In my sample project, In my sample project, I have added a new button that throw
 
 I will use the Jasmine Project I had to call it as follows:
 
-`
+
 
     it("Reproducing issue 1317", function() {
 
@@ -84,7 +84,7 @@ I will use the Jasmine Project I had to call it as follows:
     }).toThrowError(); 
 
 
-    });`
+    });
 
 The idea behind this test case is that if the bug issue wasn’t happening, both expect sections should return the same result (
 
@@ -122,7 +122,7 @@ This happens because a Jasmine error checking function called “getMatcher()" h
 
         }
 
-      }`
+      }
 …
 
 As the first argument is the function that is being sent (controller.ThrowSampleError),
@@ -134,7 +134,7 @@ implementations:
 My plan is to add another case for the getMatcher function,
 This case will handle arguments list of size 1.
 
-`
+
 
     function getMatcher() {
 
@@ -170,7 +170,7 @@ This case will handle arguments list of size 1.
 
         }
 
-      }`
+      }
 
 …
 
