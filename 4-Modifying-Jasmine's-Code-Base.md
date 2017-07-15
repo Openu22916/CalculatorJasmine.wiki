@@ -211,4 +211,4 @@ https://travis-ci.org/jasmine/jasmine/builds/253916250?utm_source=github_status&
 which was successfully built.
 ![Successful buid](http://i.imgur.com/g6H9YGe.png)
 
-now all that is left for me to do is to wait and see if and when will my fix be pushed to Jasmine's Master.
+now all that is left for me to do is to wait and see if and when will my fix be pushed to Jasmine's Master Repository.
