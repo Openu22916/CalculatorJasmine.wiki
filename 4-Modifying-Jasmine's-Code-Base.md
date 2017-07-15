@@ -19,8 +19,7 @@ That’s basically saying that the issue request that the “toThrowError” fun
 It basically says that the “toThrowError” function is used to catch js thrown errors using jasmine,
 The following example is stated:
 
-`
-    describe('toThrowError test case', function() {
+`describe('toThrowError test case', function() {
 
     it('test getRandomNumber function for undefined', function() {
 
@@ -43,11 +42,10 @@ The following example is stated:
     });`
 
 toThrowError matcher takes 1 or 2 parameters
-•	1 Parameter - Either exception message or exception type
-•	2 Parameters - Exception type and Exception message
-2.	
- 
-3.	I will now reproduce this issue using the Jasmine calculator application that I have created.
+* 1 Parameter - Either exception message or exception type
+* 2 Parameters - Exception type and Exception message
+
+2. I will now reproduce this issue using the Jasmine calculator application that I have created.
 In my sample project, In my sample project, I have added a new button that throws an Error.
 
 `Controller.prototype.ThrowSampleError = function()
@@ -77,6 +75,7 @@ The idea behind this test case is that if the bug issue wasn’t happening, both
 When using this function I get the following error message for the second function:
 **"Expected function not to throw an Error, but it threw Error."**
 This happens because a Jasmine error checking function called “getMatcher()" has the following if statements:
+
 `function getMatcher() {
 
   var expected = null,
@@ -107,10 +106,15 @@ This happens because a Jasmine error checking function called “getMatcher()" h
 
         }
 
-      }
+      }`
 …
-As the first argument is the function that is being sent (controller.ThrowSampleError), the second argument should be the error type (the “Error” class in this case, it could also be any one of extended implementations:
+
+As the first argument is the function that is being sent (controller.ThrowSampleError),
+The second argument should be the error type (the “Error” class in this case, it could also be any one of extended 
+
+implementations:
   ![](http://imgur.com/NdVWf0D.png)
+
 My plan is to add another case for the getMatcher function,
 This case will handle arguments list of size 1.
 
@@ -148,9 +152,12 @@ This case will handle arguments list of size 1.
 
         }
 
-      }
+      }`
+
 …
+
 As expected this small change fixed the issue.
+
 A few words on this fix:
 If it was my code I would have fixed this issue differently, 
 I would rather use a switch statement instead of the 3 different “if” statements, 
