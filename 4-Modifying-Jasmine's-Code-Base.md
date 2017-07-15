@@ -53,9 +53,12 @@ In my sample project, In my sample project, I have added a new button that throw
 `
 
     Controller.prototype.ThrowSampleError = function()
-{
-     throw new Error();
-};`
+
+    {
+
+    throw new Error();
+
+    };`
 
 I will use the Jasmine Project I had to call it as follows:
 
@@ -63,19 +66,25 @@ I will use the Jasmine Project I had to call it as follows:
 
     it("Reproducing issue 1317", function() {
 
+
     expect(function() {	
 
         controller.ThrowSampleError();
 
+
     }).toThrowError(Error);
-	
+
+
     expect(function() {
 
-        controller.ThrowSampleError();
+
+    controller.ThrowSampleError();
+
 
     }).toThrowError(); 
 
-  });`
+
+    });`
 
 The idea behind this test case is that if the bug issue wasn’t happening, both expect sections should return the same result (
 
