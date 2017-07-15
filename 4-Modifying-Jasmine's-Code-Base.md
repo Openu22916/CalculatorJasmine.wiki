@@ -20,7 +20,8 @@ It basically says that the “toThrowError” function is used to catch js throw
 The following example is stated:
 
 `//reporduce:
-describe('toThrowError test case', function() {
+
+    describe('toThrowError test case', function() {
 
     it('test getRandomNumber function for undefined', function() {
 
