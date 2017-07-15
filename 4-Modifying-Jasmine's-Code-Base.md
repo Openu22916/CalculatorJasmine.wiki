@@ -92,15 +92,13 @@ When using this function I get the following error message for the second functi
 **"Expected function not to throw an Error, but it threw Error."**
 This happens because a Jasmine error checking function called “getMatcher()" has the following if statements:
 
-`
-
     function getMatcher() {
 
-  var expected = null,
+    var expected = null,
 
-   errorType = null;
+    errorType = null;
 
-   if (arguments.length == 2) {
+    if (arguments.length == 2) {
 
         expected = arguments[1];
 
