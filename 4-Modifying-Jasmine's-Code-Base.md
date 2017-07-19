@@ -48,7 +48,7 @@ toThrowError matcher takes 1 or 2 parameters
 * 2 Parameters - Exception type and Exception message
 
 2. I will now reproduce this issue using the Jasmine calculator application that I have created.
-In my sample project, In my sample project, I have added a new button that throws an Error.
+In my sample project, I have added a new button that throws an Error.
 
 `
 
