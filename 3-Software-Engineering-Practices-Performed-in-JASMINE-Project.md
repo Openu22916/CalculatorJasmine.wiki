@@ -8,5 +8,5 @@ I have identified the following software engineering practices that are used in 
 6. Use of Burnup Chart - https://www.pivotaltracker.com/reports/v2/projects/10606/overview?selected_tab=burnup
 7. Use of Comulative flow chart - https://www.pivotaltracker.com/reports/v2/projects/10606/overview?selected_tab=flow
 8. Use of Iterations(Sprints) of a week - https://www.pivotaltracker.com/reports/v2/projects/10606/iterations/current
-9. Use of Story Points, Acceptans Criteria, Tasks and US within each iteration:
+9. Use of Story Points, Acceptance Criteria, Tasks and US within each iteration:
 ![](https://image.ibb.co/mkkqWQ/jasmine_Backlog_Content.png)
