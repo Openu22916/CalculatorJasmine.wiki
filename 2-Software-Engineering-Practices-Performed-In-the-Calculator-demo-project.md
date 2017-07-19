@@ -23,7 +23,7 @@ during my coding session I have managed to check it and I have found some minor 
 * When I have created a label element to show error messages, I didnt notice at first that i didnt change its ID property. * This issue was discovered by the TDD that I have created in a quickly and efficiently.
 
 ## Seqeuence Diagram
-In order to have beter understanding of my application's purpose and usage methods, I have created a Sequence Diagram to  guide me through the development process.
+In order to have better understanding of my application's purpose and usage methods, I have created a Sequence Diagram to  guide me through the development process.
 ![](https://image.ibb.co/bzcGJ5/sequence.png)
 
 ## Use Case Diagram
